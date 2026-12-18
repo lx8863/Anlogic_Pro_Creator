@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anlogic Pro Creator"
+  short_description: "Create Anlogic TD projects with Verilog, ModelSim and VS Code"
+  default_prompt: "Use $anlogic-pro-creator to scaffold and verify an EG4S20 project."
