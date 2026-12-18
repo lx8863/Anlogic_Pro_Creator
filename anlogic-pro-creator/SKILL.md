@@ -25,3 +25,9 @@ python scripts/build.py build
 ```
 
 Require PASS TB_<top> in the simulation transcript. Check the build exit status, reports/build.log and a fresh output/<top>.bit. A failed build preserves the last successful bitstream. Report skipped checks and relevant warnings. For synthesis alone run python scripts/build.py synth. The build invokes TD directly and requires no MCP server.
+
+On Windows the generator installs Ctrl+Shift+F8 in the default VS Code profile
+for the Anlogic: ModelSim task. Open the generated folder as workspace root.
+The workspace setting anlogic.modelsim enables the binding. Use --no-shortcut
+to skip profile changes. If the generator reports a conflict or JSONC, preserve
+existing bindings and show the suggested entry. Verify the task and binding match.
